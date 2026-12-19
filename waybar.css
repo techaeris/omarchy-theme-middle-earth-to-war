@@ -1,0 +1,16 @@
+/* Middle Earth: To War! — Waybar Palette */
+@define-color background #101410;
+@define-color surface #0a0d0a;
+@define-color foreground #e8dec6;
+@define-color bright_foreground #faf4e4;
+@define-color accent #d9a441;
+@define-color accent_bright #f0c465;
+@define-color accent_secondary #5fa85a;
+@define-color ember #c95b3c;
+@define-color steel #6e90b3;
+@define-color bronze #b38867;
+@define-color sage #75b8a8;
+@define-color selection #3a331d;
+@define-color muted #8e8a78;
+@define-color critical #e67855;
+@define-color border #1f241c;

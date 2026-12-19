@@ -1,0 +1,99 @@
+# Middle Earth: To War! — btop Theme
+# Deep Riddermark Pine-Charcoal (#101410), Shadowed Valley (#0a0d0a),
+# Weathered Timber (#1f241c), Gilded Bronze Wash (#3a331d),
+# Rohan Burnished Gold (#d9a441 / #f0c465), Plains of Rohan Green (#5fa85a / #7ecc76),
+# Forge Ember (#c95b3c / #e67855), Elven Steel (#6e90b3), Bronze (#b38867), Misty Sage (#75b8a8).
+
+# Main background
+theme[main_bg]="#101410"
+
+# Main text color
+theme[main_fg]="#e8dec6"
+
+# Title color for boxes
+theme[title]="#faf4e4"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#d9a441"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#3a331d"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#faf4e4"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#8e8a78"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#e8dec6"
+
+# Background color of the percentage meters
+theme[meter_bg]="#1f241c"
+
+# Misc colors for processes box
+theme[proc_misc]="#b38867"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#d9a441"
+theme[mem_box]="#5fa85a"
+theme[net_box]="#75b8a8"
+theme[proc_box]="#b38867"
+
+# Box divider line and small boxes line color
+theme[div_line]="#1f241c"
+
+# Temperature graph color (Misty Sage -> Rohan Gold -> Forge Ember)
+theme[temp_start]="#75b8a8"
+theme[temp_mid]="#d9a441"
+theme[temp_end]="#c95b3c"
+
+# CPU graph colors (Rohan Gold -> Bright Gold -> Forge Ember)
+theme[cpu_start]="#d9a441"
+theme[cpu_mid]="#f0c465"
+theme[cpu_end]="#e67855"
+
+# Mem/Disk free meter (Plains Green -> Bright Green -> Misty Sage)
+theme[free_start]="#5fa85a"
+theme[free_mid]="#7ecc76"
+theme[free_end]="#95d4c5"
+
+# Mem/Disk cached meter (Elven Steel -> Bright Steel -> Misty Sage)
+theme[cached_start]="#6e90b3"
+theme[cached_mid]="#8eb2d6"
+theme[cached_end]="#95d4c5"
+
+# Mem/Disk available meter (Misty Sage -> Plains Green -> Bright Gold)
+theme[available_start]="#75b8a8"
+theme[available_mid]="#5fa85a"
+theme[available_end]="#f0c465"
+
+# Mem/Disk used meter (Rohan Gold -> Bronze -> Forge Ember)
+theme[used_start]="#d9a441"
+theme[used_mid]="#b38867"
+theme[used_end]="#e67855"
+
+# Download graph colors (Misty Sage -> Bright Sage -> Plains Green)
+theme[download_start]="#75b8a8"
+theme[download_mid]="#95d4c5"
+theme[download_end]="#7ecc76"
+
+# Upload graph colors (Elven Steel -> Bronze -> Bright Gold)
+theme[upload_start]="#6e90b3"
+theme[upload_mid]="#cf9f7c"
+theme[upload_end]="#f0c465"
+
+# Process box color gradient
+theme[process_start]="#d9a441"
+theme[process_mid]="#5fa85a"
+theme[process_end]="#b38867"
+
+# Graph gradient colors (Riddermark -> Gilded Banner spectrum)
+theme[gradient_color_0]="#101410"
+theme[gradient_color_1]="#0a0d0a"
+theme[gradient_color_2]="#1f241c"
+theme[gradient_color_3]="#3a331d"
+theme[gradient_color_4]="#5fa85a"
+theme[gradient_color_5]="#75b8a8"
+theme[gradient_color_6]="#d9a441"
+theme[gradient_color_7]="#e67855"

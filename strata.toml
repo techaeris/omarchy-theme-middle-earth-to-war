@@ -1,0 +1,21 @@
+# Middle Earth: To War! — Custom Strata File Manager Palette
+# Strata follows Omarchy live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "Middle Earth: To War!" in Strata's Your Themes library.
+
+[[themes]]
+id = "middle-earth-to-war"
+name = "Middle Earth: To War!"
+background = "#101410"
+surface = "#0a0d0a"
+text = "#e8dec6"
+accent = "#d9a441"
+danger = "#c95b3c"
+muted = "#1f241c"
+highlight = "#3a331d"
+border = "#1f241c"
+dim_text = "#8e8a78"
+syntax_keyword = "#b38867"
+syntax_string = "#5fa85a"
+syntax_constant = "#f0c465"
+syntax_type = "#75b8a8"
+syntax_preprocessor = "#6e90b3"

@@ -1,0 +1,75 @@
+# Middle Earth: To War! (`middle-earth-to-war`) — Omarchy 4.6+ Theme Palette
+# Built natively on Omarchy 4.6's colors.toml template engine
+# Surfaces: Deep Riddermark Pine-Charcoal (#101410), Shadowed Valley (#0a0d0a),
+#           Weathered Timber & Iron (#1f241c), Gilded Bronze Wash (#3a331d)
+# Typography: Warm Cream / Parchment (#e8dec6), Ivory Banner (#faf4e4), Aged Stone (#8e8a78)
+# Accents: Rohan Burnished Gold (#d9a441 / #f0c465), Plains of Rohan Green (#5fa85a / #7ecc76),
+#          Forge Ember (#c95b3c / #e67855), Elven Steel Blue (#6e90b3 / #8eb2d6),
+#          Horse-Lord Bronze (#b38867 / #cf9f7c), Misty Valley Sage (#75b8a8 / #95d4c5)
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#d9a441"
+accent_secondary = "#5fa85a"
+cursor = "#d9a441"
+selection = "#3a331d"
+selection_background = "#3a331d"
+selection_foreground = "#faf4e4"
+muted = "#8e8a78"
+
+# Boot Splash & Login Accents
+splash_accent = "#d9a441"
+splash_foreground = "#faf4e4"
+
+# Backgrounds (Deep Riddermark Pine-Charcoal, Shadowed Valley & Weathered Timber)
+background = "#101410"
+dark_surface = "#0a0d0a"
+dark_background = "#0a0d0a"
+darker_background = "#070907"
+lighter_background = "#1f241c"
+
+# Foregrounds (Warm Cream / Parchment, Ivory Banner & Aged Stone)
+foreground = "#e8dec6"
+dark_foreground = "#8e8a78"
+light_foreground = "#f2ebd8"
+bright_foreground = "#faf4e4"
+
+# Hyprland & Shell Active/Inactive Border Gradients (Rohan Gold -> Bright Gold -> Plains Green)
+hyprland_active_border = "rgba(d9a441ee) rgba(f0c465ee) rgba(5fa85aee) 45deg"
+hyprland_inactive_border = "rgba(1f241ccc)"
+
+# Semantic Colors (Riddermark & Last Alliance Spectrum — contrast verified on #101410)
+red = "#c95b3c"
+green = "#5fa85a"
+yellow = "#d9a441"
+orange = "#c95b3c"
+blue = "#6e90b3"
+magenta = "#b38867"
+cyan = "#75b8a8"
+brown = "#b38867"
+
+bright_red = "#e67855"
+bright_green = "#7ecc76"
+bright_yellow = "#f0c465"
+bright_blue = "#8eb2d6"
+bright_magenta = "#cf9f7c"
+bright_cyan = "#95d4c5"
+
+# Standard 16-Color ANSI Palette (Middle Earth: To War! Specification)
+color0 = "#101410"
+color1 = "#c95b3c"
+color2 = "#5fa85a"
+color3 = "#d9a441"
+color4 = "#6e90b3"
+color5 = "#b38867"
+color6 = "#75b8a8"
+color7 = "#e8dec6"
+color8 = "#1f241c"
+color9 = "#e67855"
+color10 = "#7ecc76"
+color11 = "#f0c465"
+color12 = "#8eb2d6"
+color13 = "#cf9f7c"
+color14 = "#95d4c5"
+color15 = "#faf4e4"

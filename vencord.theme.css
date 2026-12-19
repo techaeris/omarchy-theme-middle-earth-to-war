@@ -1,0 +1,409 @@
+/**
+ * @name Middle Earth: To War!
+ * @description Riddermark & War of the Last Alliance dark Discord theme matching the Middle Earth: To War! Omarchy 4.6+ theme.
+ * @author Middle Earth: To War! Theme Contributors
+ * @version 1.0.0
+ */
+
+/* ============================================================================
+ * Middle Earth: To War! — Self-Contained Omarchy Theme for Vencord / Vesktop / BetterDiscord
+ * Palette Source: colors.toml & shell.toml (Mode: Dark, Zero External @import)
+ * ============================================================================ */
+
+:root,
+.theme-dark,
+.theme-light,
+.visual-refresh,
+.visual-refresh.theme-dark,
+.visual-refresh.theme-light {
+  color-scheme: dark;
+
+  /* ── Omarchy Riddermark Palette Reference Tokens ───────────────────────── */
+  --omarchy-bg-primary: #101410;
+  --omarchy-bg-secondary: #0a0d0a;
+  --omarchy-bg-tertiary: #070907;
+  --omarchy-bg-floating: #1f241c;
+  --omarchy-bg-selection: #3a331d;
+
+  --omarchy-text-normal: #e8dec6;
+  --omarchy-text-bright: #faf4e4;
+  --omarchy-text-muted: #8e8a78;
+  --omarchy-text-channels: #8e8a78;
+
+  --omarchy-accent: #d9a441;
+  --omarchy-accent-hover: #f0c465;
+  --omarchy-accent-active: #b8872f;
+  --omarchy-accent-secondary: #5fa85a;
+  --omarchy-accent-bronze: #b38867;
+  --omarchy-accent-text: #101410;
+
+  --omarchy-positive: #5fa85a;
+  --omarchy-warning: #d9a441;
+  --omarchy-danger: #c95b3c;
+
+  --omarchy-ansi-blue: #6e90b3;
+  --omarchy-ansi-magenta: #b38867;
+  --omarchy-ansi-cyan: #75b8a8;
+
+  --omarchy-border-subtle: rgba(232, 222, 198, 0.08);
+  --omarchy-border-normal: rgba(217, 164, 65, 0.20);
+  --omarchy-border-strong: rgba(217, 164, 65, 0.44);
+
+  /* ── Surfaces & Backgrounds (Classic + Visual Refresh) ─────────────────── */
+  --background-primary: #101410;
+  --bg-base-primary: #101410;
+  --background-base-low: #101410;
+  --chat-background-default: #101410;
+  --bg-overlay-chat: #101410;
+  --bg-overlay-home: #101410;
+  --home-background: #101410;
+
+  --background-secondary: #0a0d0a;
+  --background-secondary-alt: #0a0d0a;
+  --bg-base-secondary: #0a0d0a;
+  --background-base-lower: #0a0d0a;
+  --bg-overlay-2: #0a0d0a;
+  --bg-overlay-app-frame: #0a0d0a;
+
+  --background-tertiary: #070907;
+  --bg-base-tertiary: #070907;
+  --background-base-lowest: #070907;
+  --bg-overlay-3: #070907;
+  --bg-mod-faint: rgba(31, 36, 28, 0.52);
+  --bg-mod-subtle: rgba(31, 36, 28, 0.74);
+  --bg-mod-normal: rgba(31, 36, 28, 0.90);
+  --bg-mod-strong: #1f241c;
+
+  --background-floating: #1f241c;
+  --bg-surface-raised: #1f241c;
+  --bg-surface-overlay: #1f241c;
+  --bg-overlay-floating: #1f241c;
+  --background-surface-high: #1f241c;
+  --background-surface-higher: #1f241c;
+  --background-surface-highest: #1f241c;
+  --background-nested-floating: #0a0d0a;
+  --background-accent: #3a331d;
+
+  --modal-background: #1f241c;
+  --modal-footer-background: #0a0d0a;
+  --card-primary-bg: #0a0d0a;
+  --card-secondary-bg: #070907;
+  --autocomplete-bg: #1f241c;
+
+  --channeltextarea-background: #0a0d0a;
+  --input-background: #0a0d0a;
+  --input-border: rgba(217, 164, 65, 0.22);
+  --search-popout-option-fade: linear-gradient(90deg, transparent, #1f241c 80%);
+  --search-popout-option-fade-hover: linear-gradient(90deg, transparent, #3a331d 80%);
+
+  /* ── Interactive Modifiers & Message Highlights ────────────────────────── */
+  --background-modifier-hover: rgba(250, 244, 228, 0.05);
+  --background-modifier-active: rgba(250, 244, 228, 0.10);
+  --background-modifier-selected: rgba(58, 51, 29, 0.90);
+  --background-modifier-accent: rgba(217, 164, 65, 0.12);
+
+  --background-message-hover: rgba(250, 244, 228, 0.035);
+  --background-mentioned: rgba(58, 51, 29, 0.62);
+  --background-mentioned-hover: rgba(58, 51, 29, 0.86);
+  --background-message-highlight: rgba(58, 51, 29, 0.62);
+  --background-message-highlight-hover: rgba(58, 51, 29, 0.86);
+  --background-message-automod: rgba(201, 91, 60, 0.14);
+  --background-message-automod-hover: rgba(201, 91, 60, 0.24);
+
+  /* ── Typography & Icons ────────────────────────────────────────────────── */
+  --text-normal: #e8dec6;
+  --text-default: #e8dec6;
+  --text-primary: #e8dec6;
+
+  --header-primary: #faf4e4;
+  --text-strong: #faf4e4;
+
+  --header-secondary: #8e8a78;
+  --text-secondary: #8e8a78;
+
+  --text-muted: #8e8a78;
+  --text-tertiary: #8e8a78;
+  --channels-default: #8e8a78;
+  --channel-icon: #8e8a78;
+  --channel-text-area-placeholder: #8e8a78;
+  --textbox-markdown-syntax: #8e8a78;
+
+  --interactive-normal: #e8dec6;
+  --interactive-hover: #faf4e4;
+  --interactive-active: #faf4e4;
+  --interactive-muted: #8e8a78;
+
+  --icon-primary: #faf4e4;
+  --icon-secondary: #e8dec6;
+  --icon-tertiary: #8e8a78;
+  --icon-muted: #8e8a78;
+
+  /* ── Brand Accent, Links & Mentions ────────────────────────────────────── */
+  --brand-experiment: #d9a441;
+  --brand-experiment-500: #d9a441;
+  --brand-experiment-560: #f0c465;
+  --brand-experiment-600: #b8872f;
+  --brand-500: #d9a441;
+  --brand-560: #f0c465;
+  --brand-600: #b8872f;
+  --brand-experiment-10a: rgba(217, 164, 65, 0.10);
+  --brand-experiment-15a: rgba(217, 164, 65, 0.15);
+  --brand-experiment-20a: rgba(217, 164, 65, 0.20);
+  --brand-experiment-25a: rgba(217, 164, 65, 0.25);
+  --brand-experiment-30a: rgba(217, 164, 65, 0.30);
+
+  --text-link: #75b8a8;
+  --text-link-low-saturation: #8eb2d6;
+  --text-brand: #d9a441;
+  --control-brand-foreground: #d9a441;
+  --control-brand-foreground-new: #d9a441;
+  --focus-primary: #d9a441;
+
+  --mention-foreground: #f0c465;
+  --mention-background: rgba(217, 164, 65, 0.18);
+
+  --button-filled-brand-background: #d9a441;
+  --button-filled-brand-background-hover: #f0c465;
+  --button-filled-brand-background-active: #b8872f;
+  --button-filled-brand-text: #101410;
+
+  --button-secondary-background: #1f241c;
+  --button-secondary-background-hover: #3a331d;
+  --button-secondary-background-active: #101410;
+
+  /* ── Semantic Status Colors (Online / Idle / DND) ──────────────────────── */
+  --status-positive: #5fa85a;
+  --status-positive-background: #5fa85a;
+  --status-positive-text: #101410;
+  --text-positive: #7ecc76;
+  --info-positive-foreground: #7ecc76;
+  --info-positive-background: rgba(95, 168, 90, 0.15);
+
+  --status-warning: #d9a441;
+  --status-warning-background: #d9a441;
+  --status-warning-text: #101410;
+  --text-warning: #f0c465;
+  --info-warning-foreground: #f0c465;
+  --info-warning-background: rgba(217, 164, 65, 0.15);
+
+  --status-danger: #c95b3c;
+  --status-danger-background: #c95b3c;
+  --status-danger-text: #faf4e4;
+  --text-danger: #e67855;
+  --info-danger-foreground: #e67855;
+  --info-danger-background: rgba(201, 91, 60, 0.16);
+  --button-danger-background: #c95b3c;
+  --button-danger-background-hover: #e67855;
+
+  /* ── Borders & Scrollbars ──────────────────────────────────────────────── */
+  --border-faint: rgba(232, 222, 198, 0.08);
+  --border-subtle: rgba(232, 222, 198, 0.08);
+  --border-normal: rgba(217, 164, 65, 0.20);
+  --border-strong: rgba(217, 164, 65, 0.44);
+
+  --scrollbar-thin-thumb: #1f241c;
+  --scrollbar-thin-track: transparent;
+  --scrollbar-auto-thumb: #1f241c;
+  --scrollbar-auto-track: #070907;
+  --scrollbar-auto-scrollbar-color-thumb: #1f241c;
+  --scrollbar-auto-scrollbar-color-track: #070907;
+}
+
+/* ============================================================================
+ * Riddermark Banner UI Polish — Gilded Channel Rails, Code Blocks & Focus Rings
+ * ============================================================================ */
+
+::selection {
+  background-color: var(--omarchy-bg-selection);
+  color: var(--omarchy-text-bright);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--omarchy-bg-floating);
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--omarchy-accent);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+/* Message Hover & Gilded Mention Rail */
+[class*="message_"]:hover {
+  background-color: var(--background-message-hover);
+}
+
+[class*="mentioned_"] {
+  background-color: var(--background-mentioned) !important;
+  border-left: 3px solid var(--omarchy-accent);
+}
+
+[class*="mentioned_"]:hover {
+  background-color: var(--background-mentioned-hover) !important;
+}
+
+[class*="mentioned_"]::before {
+  background-color: var(--omarchy-accent) !important;
+}
+
+.mention,
+[class*="mention_"] {
+  color: var(--omarchy-accent-hover);
+  background-color: rgba(217, 164, 65, 0.16);
+  border-radius: 4px;
+  padding: 0 4px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.mention:hover,
+[class*="mention_"]:hover {
+  color: var(--omarchy-bg-primary);
+  background-color: var(--omarchy-accent);
+}
+
+/* Active Channel Banner Rail & Unread Indicators */
+[class*="modeSelected_"] [class*="link_"],
+[class*="modeSelected_"]:hover [class*="link_"] {
+  background-color: var(--background-modifier-selected);
+  border-radius: 0 6px 6px 0;
+  box-shadow: inset 3px 0 0 var(--omarchy-accent);
+}
+
+[class*="modeSelected_"] [class*="name_"],
+[class*="modeSelected_"] [class*="icon_"] {
+  color: var(--omarchy-text-bright);
+}
+
+[class*="unread_"][class*="unreadRelevant_"],
+[class*="pill_"] span {
+  background-color: var(--omarchy-accent);
+  border-radius: 0 4px 4px 0;
+}
+
+/* Code Blocks & Inline Code */
+[class*="markup_"] pre {
+  background-color: #0a0d0a;
+  border: 1px solid var(--omarchy-border-normal);
+  border-left: 3px solid var(--omarchy-accent-secondary);
+  border-radius: 6px;
+}
+
+[class*="markup_"] code,
+code.inline,
+.hljs {
+  background-color: #0a0d0a;
+  color: var(--omarchy-text-normal);
+  border: 1px solid var(--omarchy-border-subtle);
+  border-radius: 4px;
+}
+
+[class*="markup_"] pre code,
+[class*="markup_"] pre .hljs {
+  border: none;
+  background-color: transparent;
+}
+
+.hljs-comment,
+.hljs-quote {
+  color: var(--omarchy-text-muted);
+}
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-subst {
+  color: var(--omarchy-ansi-magenta);
+}
+
+.hljs-string,
+.hljs-doctag,
+.hljs-regexp {
+  color: var(--omarchy-positive);
+}
+
+.hljs-number,
+.hljs-literal,
+.hljs-type,
+.hljs-built_in {
+  color: var(--omarchy-warning);
+}
+
+.hljs-title,
+.hljs-section,
+.hljs-function,
+.hljs-name {
+  color: var(--omarchy-accent);
+}
+
+.hljs-attr,
+.hljs-attribute,
+.hljs-variable,
+.hljs-template-variable {
+  color: var(--omarchy-ansi-cyan);
+}
+
+.hljs-deletion,
+.hljs-meta {
+  color: var(--omarchy-danger);
+}
+
+/* Chat Input Bar, Search Box & Gilded Focus Rings */
+[class*="channelTextArea_"] [class*="scrollableContainer_"] {
+  background-color: var(--channeltextarea-background);
+  border: 1px solid var(--omarchy-border-normal);
+  border-radius: 8px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+[class*="channelTextArea_"] [class*="scrollableContainer_"]:focus-within {
+  border-color: var(--omarchy-accent);
+  box-shadow: 0 0 0 1px rgba(217, 164, 65, 0.38);
+}
+
+[class*="searchBar_"],
+[class*="inputDefault_"] {
+  background-color: var(--input-background);
+  border: 1px solid var(--omarchy-border-normal);
+  border-radius: 6px;
+  color: var(--omarchy-text-normal);
+}
+
+[class*="searchBar_"]:focus-within,
+[class*="inputDefault_"]:focus {
+  border-color: var(--omarchy-accent);
+}
+
+/* Brand Button Contrast */
+[class*="lookFilled_"][class*="colorBrand_"],
+[class*="lookFilled_"][class*="colorBrandNew_"] {
+  background-color: var(--omarchy-accent);
+  color: var(--omarchy-accent-text);
+  border-radius: 6px;
+}
+
+[class*="lookFilled_"][class*="colorBrand_"]:hover,
+[class*="lookFilled_"][class*="colorBrandNew_"]:hover {
+  background-color: var(--omarchy-accent-hover);
+  color: var(--omarchy-accent-text);
+}
+
+/* Floating Cards, Popouts, Context Menus & Modals */
+[class*="menu_"],
+[class*="userPopoutOuter_"],
+[class*="root_"][role="dialog"] {
+  background-color: var(--background-floating);
+  border: 1px solid var(--omarchy-border-normal);
+  border-top: 2px solid var(--omarchy-accent);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.58);
+}

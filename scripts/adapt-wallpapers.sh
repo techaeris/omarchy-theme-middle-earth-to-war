@@ -1,0 +1,42 @@
+#!/usr/bin/env bash
+# Regenerate all 20 Rohan-framed 2880x1800 (16:10) WebP wallpapers for
+# "Middle Earth: To War!" (`middle-earth-to-war`) from Dogan Ural's 20 portrait plates.
+#
+# Usage:
+#   ./scripts/adapt-wallpapers.sh [SOURCE_DIR] [OUTPUT_DIR]
+#
+# Defaults:
+#   SOURCE_DIR: "$HOME/Pictures/Middle Earth to War"
+#   OUTPUT_DIR: "<repo>/backgrounds"
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+REPO_DIR="$(cd -- "$SCRIPT_DIR/.." && pwd)"
+SOURCE_DIR="${1:-$HOME/Pictures/Middle Earth to War}"
+OUTPUT_DIR="${2:-$REPO_DIR/backgrounds}"
+
+if [[ ! -d "$SOURCE_DIR" ]]; then
+  echo "Error: Source artwork directory not found: $SOURCE_DIR" >&2
+  echo "Usage: $0 [SOURCE_DIR] [OUTPUT_DIR]" >&2
+  exit 1
+fi
+
+if ! command -v rsvg-convert >/dev/null 2>&1; then
+  echo "Error: rsvg-convert (librsvg) is required to render the gilded vector frames." >&2
+  exit 1
+fi
+
+echo "==> Adapting 20 Middle Earth: To War! portrait plates into 2880x1800 WebP..."
+echo "    Source: $SOURCE_DIR"
+echo "    Output: $OUTPUT_DIR"
+
+if command -v uv >/dev/null 2>&1; then
+  uv run --with pillow --with numpy python3 "$SCRIPT_DIR/generate-wallpapers.py" \
+    --source-dir "$SOURCE_DIR" \
+    --output-dir "$OUTPUT_DIR"
+else
+  python3 "$SCRIPT_DIR/generate-wallpapers.py" \
+    --source-dir "$SOURCE_DIR" \
+    --output-dir "$OUTPUT_DIR"
+fi

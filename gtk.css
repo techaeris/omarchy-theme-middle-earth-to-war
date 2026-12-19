@@ -1,0 +1,54 @@
+/* Middle Earth: To War! — GTK 3 & GTK 4 Riddermark Palette */
+@define-color background #101410;
+@define-color surface #0a0d0a;
+@define-color selection_bronze #3a331d;
+@define-color raised_surface #1f241c;
+@define-color foreground #e8dec6;
+@define-color bright_foreground #faf4e4;
+@define-color aged_stone #8e8a78;
+@define-color rohan_gold #d9a441;
+@define-color bright_gold #f0c465;
+@define-color plains_green #5fa85a;
+@define-color bright_green #7ecc76;
+@define-color forge_ember #c95b3c;
+@define-color bright_ember #e67855;
+@define-color elven_steel #6e90b3;
+@define-color horse_bronze #b38867;
+@define-color misty_sage #75b8a8;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @surface;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @surface;
+@define-color headerbar_fg_color @bright_foreground;
+@define-color headerbar_border_color alpha(@raised_surface, 0.90);
+@define-color card_bg_color @surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @surface;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @surface;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @rohan_gold;
+@define-color accent_fg_color @background;
+@define-color accent_color @bright_gold;
+@define-color destructive_bg_color @forge_ember;
+@define-color destructive_fg_color @background;
+@define-color success_bg_color @plains_green;
+@define-color success_fg_color @background;
+@define-color warning_bg_color @rohan_gold;
+@define-color warning_fg_color @background;
+@define-color error_bg_color @bright_ember;
+@define-color error_fg_color @background;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @selection_bronze;
+@define-color theme_selected_fg_color @bright_foreground;
+@define-color insensitive_fg_color @aged_stone;
+@define-color borders alpha(@raised_surface, 0.90);
