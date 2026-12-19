@@ -15,6 +15,7 @@ SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 REPO_DIR="$(cd -- "$SCRIPT_DIR/.." && pwd)"
 SOURCE_DIR="${1:-$HOME/Pictures/Middle Earth to War}"
 OUTPUT_DIR="${2:-$REPO_DIR/backgrounds}"
+WATERMARK_TEXT="${WATERMARK_TEXT:-BUILT BY TECHAERIS}"
 
 if [[ ! -d "$SOURCE_DIR" ]]; then
   echo "Error: Source artwork directory not found: $SOURCE_DIR" >&2
@@ -28,15 +29,18 @@ if ! command -v rsvg-convert >/dev/null 2>&1; then
 fi
 
 echo "==> Adapting 20 Middle Earth: To War! portrait plates into 2880x1800 WebP..."
-echo "    Source: $SOURCE_DIR"
-echo "    Output: $OUTPUT_DIR"
+echo "    Source:    $SOURCE_DIR"
+echo "    Output:    $OUTPUT_DIR"
+echo "    Watermark: $WATERMARK_TEXT"
 
 if command -v uv >/dev/null 2>&1; then
   uv run --with pillow --with numpy python3 "$SCRIPT_DIR/generate-wallpapers.py" \
     --source-dir "$SOURCE_DIR" \
-    --output-dir "$OUTPUT_DIR"
+    --output-dir "$OUTPUT_DIR" \
+    --watermark "$WATERMARK_TEXT"
 else
   python3 "$SCRIPT_DIR/generate-wallpapers.py" \
     --source-dir "$SOURCE_DIR" \
-    --output-dir "$OUTPUT_DIR"
+    --output-dir "$OUTPUT_DIR" \
+    --watermark "$WATERMARK_TEXT"
 fi

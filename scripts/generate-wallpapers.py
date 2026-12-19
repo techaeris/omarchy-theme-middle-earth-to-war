@@ -290,7 +290,7 @@ def heraldic_sword_spear_svg(cx: float, cy: float) -> str:
     )
 
 
-def build_frame_svg(spec: PlateSpec) -> str:
+def build_frame_svg(spec: PlateSpec, watermark: str = "BUILT BY TECHAERIS") -> str:
     """Build the full 2880x1800 crisp vector overlay:
       - Ornate gilded gold outer border with corner accents
       - Subtle geometric gilded connecting rules on the green field
@@ -528,6 +528,14 @@ def build_frame_svg(spec: PlateSpec) -> str:
     <polygon points="{rcx},1490 {rcx + 9},1502 {rcx},1514 {rcx - 9},1502" fill="{ROHAN_GOLD}"/>
     <circle cx="{rcx}" cy="1560" r="3.5" fill="{BRIGHT_GOLD}"/>
   </g>
+
+  <!-- =================================================================== -->
+  <!-- 5. SUBTLE BUILDER WATERMARK — BOTTOM-RIGHT OUTER FIELD              -->
+  <!-- =================================================================== -->
+  <text x="{WIDTH - 144}" y="{HEIGHT - 86}" text-anchor="end"
+        font-family="JetBrainsMono Nerd Font, Liberation Mono, monospace"
+        font-size="13" font-weight="500" letter-spacing="4.8"
+        fill="{ROHAN_GOLD}" fill-opacity="0.50">{sax.escape(watermark)}</text>
 </svg>
 '''
 
@@ -560,6 +568,7 @@ def render_plate(
     output_dir: Path,
     base_field: Image.Image,
     shadow_layer: Image.Image,
+    watermark: str = "BUILT BY TECHAERIS",
 ) -> tuple[int, str, int]:
     src_path = source_dir / spec.source_file
     if not src_path.is_file():
@@ -577,7 +586,7 @@ def render_plate(
     canvas = base_field.copy()
     canvas.alpha_composite(shadow_layer)
 
-    overlay = render_svg_rgba(build_frame_svg(spec))
+    overlay = render_svg_rgba(build_frame_svg(spec, watermark=watermark))
     canvas.alpha_composite(overlay)
 
     # Paste centered artwork strictly inside the double-gold inner bevel
@@ -601,6 +610,7 @@ def main() -> int:
     parser.add_argument("--source-dir", type=Path, required=True, help="Directory containing Dogan Ural's 20 source plates")
     parser.add_argument("--output-dir", type=Path, required=True, help="Output directory for 2880x1800 WebP backgrounds")
     parser.add_argument("--workers", type=int, default=4, help="Parallel worker count")
+    parser.add_argument("--watermark", type=str, default="BUILT BY TECHAERIS", help="Subtle bottom-right corner watermark text")
     args = parser.parse_args()
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
@@ -611,7 +621,7 @@ def main() -> int:
     results: list[tuple[int, str, int]] = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
         futs = [
-            pool.submit(render_plate, spec, args.source_dir, args.output_dir, base_field, shadow_layer)
+            pool.submit(render_plate, spec, args.source_dir, args.output_dir, base_field, shadow_layer, args.watermark)
             for spec in PLATES
         ]
         for fut in concurrent.futures.as_completed(futs):
