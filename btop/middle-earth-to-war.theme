@@ -1,0 +1,87 @@
+# Middle Earth: To War! — btop Telemetry Theme
+# Base (#101410 / #1F241C), Frame (#3A331D), Foreground (#E8DEC6),
+# Muted (#8E8A78) -> Foreground (#E8DEC6) -> Accent (#D9A441 / #C95B3C) gradients.
+
+# Main background
+theme[main_bg]="#101410"
+
+# Main text color
+theme[main_fg]="#E8DEC6"
+
+# Title color for boxes
+theme[title]="#E8DEC6"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#D9A441"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#3A331D"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#FAF4E4"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#8E8A78"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#E8DEC6"
+
+# Background color of the percentage meters
+theme[meter_bg]="#1F241C"
+
+# Misc colors for processes box including mini cpu graphs and details text
+theme[proc_misc]="#C95B3C"
+
+# CPU, Memory/Disk, Network, Proc box outline colors
+theme[cpu_box]="#3A331D"
+theme[mem_box]="#3A331D"
+theme[net_box]="#3A331D"
+theme[proc_box]="#3A331D"
+
+# Box divider line and small boxes line color
+theme[div_line]="#3A331D"
+
+# Temperature / GPU thermal graph colors
+theme[temp_start]="#8E8A78"
+theme[temp_mid]="#E8DEC6"
+theme[temp_end]="#C95B3C"
+
+# CPU / GPU utilization graph colors
+theme[cpu_start]="#8E8A78"
+theme[cpu_mid]="#E8DEC6"
+theme[cpu_end]="#D9A441"
+
+# Mem/Disk free meter
+theme[free_start]="#3A331D"
+theme[free_mid]="#8E8A78"
+theme[free_end]="#E8DEC6"
+
+# Mem/Disk cached meter
+theme[cached_start]="#8E8A78"
+theme[cached_mid]="#E8DEC6"
+theme[cached_end]="#D9A441"
+
+# Mem/Disk available meter
+theme[available_start]="#8E8A78"
+theme[available_mid]="#E8DEC6"
+theme[available_end]="#D9A441"
+
+# Mem/Disk used meter
+theme[used_start]="#8E8A78"
+theme[used_mid]="#E8DEC6"
+theme[used_end]="#C95B3C"
+
+# Download graph colors
+theme[download_start]="#8E8A78"
+theme[download_mid]="#E8DEC6"
+theme[download_end]="#D9A441"
+
+# Upload graph colors
+theme[upload_start]="#8E8A78"
+theme[upload_mid]="#E8DEC6"
+theme[upload_end]="#C95B3C"
+
+# Process box color gradient
+theme[process_start]="#8E8A78"
+theme[process_mid]="#E8DEC6"
+theme[process_end]="#D9A441"
